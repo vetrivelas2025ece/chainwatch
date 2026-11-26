@@ -1,0 +1,37 @@
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d31212;
+  padding: 10px 20px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list {
+  list-style: none;
+  background-color: white;
+  padding: 5px 12px;
+  color: rgb(16, 207, 70);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.heading {
+  padding: 5px;
+  color: white;
+  margin: 0;
+}
+
+.list:hover {
+  background-color: aqua;
+  color: black;
+}

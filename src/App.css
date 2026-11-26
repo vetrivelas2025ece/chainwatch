@@ -1,0 +1,18 @@
+
+nav {
+  background-color: #222;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+}
+
+nav li {
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
